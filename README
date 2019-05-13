@@ -1,0 +1,8 @@
+This wiki is written in Markdown as a Gollum based wiki. This means it is under Git source control so that copies can be distributed and a change trail is built right in.
+
+To run the wiki locally, install Gollum and then run it.
+
+gem install gollum --no-rdoc --no-ri
+gollum
+
+This will default to listening on port 4567, http://localhost:4567/
